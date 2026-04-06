@@ -1,0 +1,40 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------------------< com.petcare:petcare-clinic >---------------------
+[INFO] Building PetCare Veterinary Clinic Management System 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ war ]---------------------------------
+[WARNING] The artifact mysql:mysql-connector-java:jar:8.0.33 has been relocated to com.mysql:mysql-connector-j:jar:8.0.33: MySQL Connector/J artifacts moved to reverse-DNS compliant Maven 2+ coordinates.
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ petcare-clinic ---
+[INFO] Deleting D:\TESTALL\BTLJAVACUOI\target
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ petcare-clinic ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ petcare-clinic ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 51 source files with javac [debug target 11] to target\classes
+[WARNING] system modules path not set in conjunction with -source 11
+[INFO] 
+[INFO] --- resources:3.4.0:testResources (default-testResources) @ petcare-clinic ---
+[INFO] skip non existing resourceDirectory D:\TESTALL\BTLJAVACUOI\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ petcare-clinic ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:3.5.4:test (default-test) @ petcare-clinic ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- war:3.3.2:war (default-war) @ petcare-clinic ---
+[INFO] Packaging webapp
+[INFO] Assembling webapp [petcare-clinic] in [D:\TESTALL\BTLJAVACUOI\target\petcare]
+[INFO] Processing war project
+[INFO] Copying webapp resources [D:\TESTALL\BTLJAVACUOI\src\main\webapp]
+[INFO] Building war: D:\TESTALL\BTLJAVACUOI\target\petcare.war
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  6.202 s
+[INFO] Finished at: 2026-04-05T05:24:24+07:00
+[INFO] ------------------------------------------------------------------------

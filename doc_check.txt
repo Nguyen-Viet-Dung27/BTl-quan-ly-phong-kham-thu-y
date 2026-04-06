@@ -1,0 +1,2 @@
+id	username	role	password_hash
+2	doctor1	DOCTOR	$2a$10$AYwbmmOQBHxFjMH55mKyzegE2jjM0cJv/AJcVWcrKV4yS9TTrxxJu
